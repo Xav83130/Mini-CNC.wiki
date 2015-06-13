@@ -3,7 +3,7 @@
 
 **Les quelques notes qui m'ont servi pour le câblages et la configuration de la CNC**
 
-**Câblage GRBL Shield:**
+## **Câblage GRBL Shield:**
 
  ![alt tag] (https://github.com/Xav83130/Mini-CNC/blob/master/Images/GRBL%20Shield.jpg)
 

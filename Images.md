@@ -1,4 +1,4 @@
-### Chariots XZ
+## Chariots XZ
 
 
 ![Axes XZ](https://github.com/Xav83130/Mini-CNC/blob/master/Images/Chariot_X_Z_V2_4%20-%20copie.jpg)
@@ -8,6 +8,6 @@
 
 ![Comparaison](https://github.com/Xav83130/Mini-CNC/blob/master/Images/WP_20150222_004.jpg)
 
-Vue coté variateur de broche
+## Vue coté variateur de broche
 
 ![Variateur](https://github.com/Xav83130/Mini-CNC/blob/master/Images/WP_20150607_003.jpg)

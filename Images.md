@@ -1,6 +1,4 @@
-Images
-
-Chariots XZ
+### Chariots XZ
 
 
 ![Axes XZ](https://github.com/Xav83130/Mini-CNC/blob/master/Images/Chariot_X_Z_V2_4%20-%20copie.jpg)

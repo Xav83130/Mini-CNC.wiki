@@ -7,3 +7,7 @@ Chariots XZ
 Comparaison avec l'imprimante 3D
 
 ![Comparaison](https://github.com/Xav83130/Mini-CNC/blob/master/Images/WP_20150222_004.jpg)
+
+Vue coté variateur de broche
+
+![Variateur](https://github.com/Xav83130/Mini-CNC/blob/master/Images/WP_20150607_003.jpg)

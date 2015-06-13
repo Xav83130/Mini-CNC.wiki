@@ -1,0 +1,1 @@
+Les quelques notes qui m'ont servi pour le câblages et la configuration de la CNC

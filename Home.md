@@ -8,7 +8,7 @@
  ![alt tag] (https://github.com/Xav83130/Mini-CNC/blob/master/Images/GRBL%20Shield.jpg)
 
 
-**Module Relais :** 
+## **Module Relais :** 
 ![alt tag] (https://github.com/Xav83130/Mini-CNC/blob/master/Images/module-relais-5v-250v-10a.jpg)
 
 **GND :** SpnEn (Noir) GND
@@ -17,12 +17,12 @@
 
 **In :** SpnEn (blanc)
 
-**Endstops :**
+## **Endstops :**
 X+
 Y-
 Z-
 
-**Boutons :**
+## **Boutons :**
 
 	Abort : Reset la carte
 	Hold : Pause
@@ -30,11 +30,11 @@ Z-
 
 	E-STOP : Arrêt d'urgence
 
-**Palpeur :** (Probe)
+## **Palpeur :** (Probe)
 
 	SEL
 	GND
 
-**Notes :**
+## **Notes :**
 	
 	X, Y et Z : tige filetée M8 (pas de 1,25mm)

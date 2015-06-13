@@ -3,8 +3,9 @@
 MDF 16mm
 
 Profilé aluminium 20x20
-> 
 
+
+***
 
 Barre lisses Diamètre 8mm (axes XZ)
 

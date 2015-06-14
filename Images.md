@@ -12,3 +12,6 @@
 
 ![Variateur](https://github.com/Xav83130/Mini-CNC/blob/master/Images/WP_20150607_003.jpg)
 
+## Palpeur d'outil
+
+![Palpeur](https://github.com/Xav83130/Mini-CNC/blob/master/Images/Palpeur.JPG)

@@ -31,6 +31,7 @@ Z-
 	E-STOP : Arrêt d'urgence
 
 ## **Palpeur :** (Probe)
+![alt tag] (https://github.com/Xav83130/Mini-CNC/blob/master/Images/Palpeur%20-%20copie.jpg)
 
 	SEL
 	GND

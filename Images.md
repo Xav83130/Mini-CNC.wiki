@@ -21,5 +21,5 @@
 ![Boutons](https://github.com/Xav83130/Mini-CNC/blob/master/Images/Boutons2.JPG)
 
 ## Cache moteur
-permet de cacher les câbles moteur
+permet de cacher les câbles moteurs
 ![cache](https://github.com/Xav83130/Mini-CNC/blob/master/Images/cache_moteur.JPG)

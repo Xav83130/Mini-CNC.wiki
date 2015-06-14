@@ -23,6 +23,8 @@ Y-
 Z-
 
 ## **Boutons :**
+![alt tag] (https://github.com/Xav83130/Mini-CNC/blob/master/Images/Boutons_copie.jpg)
+
 
 	Abort : Reset la carte
 	Hold : Pause

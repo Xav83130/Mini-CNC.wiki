@@ -23,7 +23,7 @@ Y-
 Z-
 
 ## **Boutons :**
-![alt tag] (https://github.com/Xav83130/Mini-CNC/blob/master/Images/Boutons_copie.jpg)
+![alt tag] (https://github.com/Xav83130/Mini-CNC/blob/master/Images/Boutons_copie%20-%20copie.jpg)
 
 
 	Abort : Reset la carte

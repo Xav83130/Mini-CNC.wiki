@@ -16,4 +16,6 @@
 
 ![Palpeur](https://github.com/Xav83130/Mini-CNC/blob/master/Images/Palpeur.JPG)
 
-https://github.com/Xav83130/Mini-CNC/blob/master/Images/Boutons2.JPG
+## Boutons
+
+![Boutons](https://github.com/Xav83130/Mini-CNC/blob/master/Images/Boutons2.JPG)

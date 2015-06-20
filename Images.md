@@ -23,3 +23,7 @@
 ## Cache moteur
 permet de cacher les câbles moteurs
 ![cache](https://github.com/Xav83130/Mini-CNC/blob/master/Images/cache_moteur.JPG)
+
+## Usinage Test
+Test MDF
+![cache](https://github.com/Xav83130/Mini-CNC/blob/master/Images/IMG_1046.JPG)

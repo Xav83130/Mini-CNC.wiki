@@ -1,6 +1,8 @@
 # Welcome to the Mini-CNC wiki!
 
 
+***
+
 **Les quelques notes qui m'ont servi pour le câblages et la configuration de la CNC**
 
 ## **Câblage GRBL Shield:**

@@ -1,3 +1,7 @@
+## Suite logiciels LIBRE
+
+![Logiciels](https://github.com/Xav83130/Mini-CNC/blob/master/Images/suite_logiciels.jpg?raw=true)
+
 ##Controle de la CNC:##
 
 **grblControl** https://github.com/Denvi/grblControl

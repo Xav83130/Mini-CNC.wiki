@@ -19,12 +19,12 @@ Les quelques notes qui m'ont servi pour le câblages et la configuration de la C
 
 **In :** SpnEn (blanc)
 
-## **Endstops :
+## **Endstops :**
 X+
 Y-
 Z-
 
-## **Boutons :
+## **Boutons :**
 (https://github.com/Xav83130/Mini-CNC/blob/master/Images/Boutons_copie%20-%20copie.jpg)
 
 

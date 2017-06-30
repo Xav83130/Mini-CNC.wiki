@@ -7,11 +7,11 @@ Les quelques notes qui m'ont servi pour le câblages et la configuration de la C
 
 **Câblage GRBL Shield:**
 
-https://github.com/Xav83130/Mini-CNC/blob/master/Images/GRBL%20Shield.jpg
+[GRBL Shield](https://github.com/Xav83130/Mini-CNC/blob/master/Images/GRBL%20Shield.jpg)
 
 
 **Module Relais :** 
-https://github.com/Xav83130/Mini-CNC/blob/master/Images/module-relais-5v-250v-10a.jpg
+[Relais](https://github.com/Xav83130/Mini-CNC/blob/master/Images/module-relais-5v-250v-10a.jpg)
 
 **GND :** SpnEn (Noir) GND
 
@@ -25,7 +25,7 @@ Y-
 Z-
 
 ## **Boutons :**
-https://github.com/Xav83130/Mini-CNC/blob/master/Images/Boutons_copie%20-%20copie.jpg
+[boutons](https://github.com/Xav83130/Mini-CNC/blob/master/Images/Boutons_copie%20-%20copie.jpg)
 
 
 	Abort : Reset la carte

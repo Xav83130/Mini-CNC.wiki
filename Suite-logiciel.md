@@ -15,6 +15,8 @@ STL/DXF/... to Gcode
 
 **Pycam** http://sourceforge.net/projects/pycam/?source=recommended
 
+**FreeCAD** https://freecadweb.org/?lang=fr_FR
+
 Gerber to Gcode
 
 **PCB** : http://rapid-pcb.com

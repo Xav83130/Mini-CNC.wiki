@@ -59,8 +59,8 @@ Aller sur l'onglet "**Base Geometry**".
 * Cliquer sur "**Add**". Les arêtes sont ajoutées.
      
 Aller ensuite dans l'onglet "**Depths**". 
-* "**Final Depth**" est à -10mm (correspond à l'épaisseur à usiner)
-* "**Step down**" correspond à la profondeur de passe 1mm dans notre cas.
+* **Final Depth** est à -10mm (correspond à l'épaisseur à usiner)
+* **Step down** correspond à la profondeur de passe 1mm dans notre cas.
      
 Aller dans l'onglet "**Operation**".
 * **Tool Controller** (notre outil) : Default_Tool.

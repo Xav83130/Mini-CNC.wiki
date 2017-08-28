@@ -20,7 +20,18 @@ Pour reproduire ce tutoriel, je vous propose de télécharger la pièce avec laq
      * ****************Jaune**************** : création d'une poche.
 
 3. Cliquer sur l'icône "Créer un object trajectoire de travail" en rouge.
-     Un pop-up s'ouvre, cliquer sur "****************OK****************".
-     dans la fenêtre de "vue combinée", "****************Job****************" est créé ainsi que "****************default_Tool****************".
+     Un pop-up s'ouvre, cliquer sur "****************OK****************". 
+     Dans la fenêtre de "vue combinée", "****************Job****************" est créé ainsi que "****************default_Tool****************".
 
 ![](https://github.com/Xav83130/Mini-CNC/blob/master/Tuto_Freecad/images/Vue_combinee_Job1.jpeg)
+
+4. Double-cliquer sur "**Job**". CNC Job s'ouvre dans la vue combinée. 
+     On vois 3 onglets : General, Stock et Post Processing.
+     Aller sur l'Onglet "Post Processing" et sélectionner le post-processeur que vous désirez utiliser (dans mon cas, GRBL). Une fois sélectionner cliquer sur "OK".
+
+![](https://github.com/Xav83130/Mini-CNC/blob/master/Tuto_Freecad/images/doubleclic_Job_post_processing.jpeg)
+
+5. Double-cliquer sur "Default_Tool", Tool Control s'ouvre dans la vue combinée.
+     cliquer sur "Edit Local Copy..." un pop-up s'ouvre, pour l'exemple nous allons juste modifier le Diamètre de l'outil 3mm. Ensuite entrer les vitesses de déplacement de l'outil et la vitesse de la broche.Cliquer sur "**OK**".
+
+![](https://github.com/Xav83130/Mini-CNC/blob/master/Tuto_Freecad/images/Tool_control.jpeg)

@@ -48,12 +48,14 @@ Cliquer sur "**Edit Local Copy...**" (un pop-up s'ouvre).
 ![](https://github.com/Xav83130/Mini-CNC/blob/master/Tuto_Freecad/images/Tool_control.jpeg)
 ***
 A partir de maintenant nous allons créer les parcours d'outil.
+
 Pour faire simple, je vais utiliser l'outil par défaut "**Default_Tool**", je reviendrais sur le magasin d'outil en fin de tutoriel.
 ***
 6. Cliquer sur l'icône "Parcours par rapport à un bords" en Bleu.
      
 Aller sur l'onglet "**Base Geometry**".
 * Sélectionner les arêtes du carré traversant (en vert sur l'image ci-dessous).
+![](https://github.com/Xav83130/Mini-CNC/blob/master/Tuto_Freecad/images/carre_selection.jpeg)
 * Cliquer sur "**Add**". Les arêtes sont ajoutées.
      
 Aller ensuite dans l'onglet "**Depths**". 
@@ -66,11 +68,12 @@ Aller dans l'onglet "**Operation**".
 * **Direction** : CW (direction de l'usinage).
 * **Extra Offset** : 0,00mm (ajoute un offset au diamètre de l'outil).
 
-     Cliquer sur "Apply" (Applique les changements). le parcours de détourage intérieur apparait.
+     Cliquer sur "**Apply**" (Applique les changements). le parcours de détourage intérieur apparait.
      
 
 
-
+***
+EN CONSTRUCTION
 ***
 Cliquer sur l'icône "Création d'une poche" en Jaune.
      Dans la vue combinée plusieurs onglets apparaissent: Base Geometry, Depths, Heights et Operation.

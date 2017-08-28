@@ -20,33 +20,52 @@ Pour reproduire ce tutoriel, je vous propose de télécharger la pièce avec laq
      * ****************Jaune**************** : Création d'une poche.
 ***
 3. Cliquer sur l'icône "Créer un object trajectoire de travail" en rouge.
-     Un pop-up s'ouvre, cliquer sur "****************OK****************". 
-     Dans la fenêtre de "vue combinée", "****************Job****************" est créé ainsi que "****************default_Tool****************".
+* Un pop-up s'ouvre, cliquer sur "****************OK****************".
+* Dans la fenêtre de "vue combinée", "****************Job****************" est créé ainsi que "****************default_Tool****************".
 
 ![](https://github.com/Xav83130/Mini-CNC/blob/master/Tuto_Freecad/images/Vue_combinee_Job1.jpeg)
 ***
 4. Double-cliquer sur "**Job**". CNC Job s'ouvre dans la vue combinée. 
-     On vois 3 onglets : General, Stock et Post Processing.
-     Aller sur l'Onglet "Post Processing" et sélectionner le post-processeur que vous désirez utiliser (dans mon cas, GRBL). Une fois sélectionner cliquer sur "OK".
+     On vois 3 onglets : 
+* **General**
+* **Stock**
+* **Post Processing**
+
+Aller sur l'Onglet "**Post Processing**".
+* Sélectionner le post-processeur que vous désirez utiliser (dans mon cas, GRBL).
+* Une fois sélectionner cliquer sur "**OK**".
 
 ![](https://github.com/Xav83130/Mini-CNC/blob/master/Tuto_Freecad/images/doubleclic_Job_post_processing.jpeg)
 ***
-5. Double-cliquer sur "Default_Tool", Tool Control s'ouvre dans la vue combinée.
-     cliquer sur "Edit Local Copy..." un pop-up s'ouvre, pour l'exemple nous allons juste modifier le Diamètre de l'outil 3mm. Ensuite entrer les vitesses de déplacement de l'outil et la vitesse de la broche.Cliquer sur "**OK**".
+5. Double-cliquer sur "**Default_Tool**"
+* Tool Control s'ouvre dans la vue combinée.
+
+Cliquer sur "**Edit Local Copy...**" (un pop-up s'ouvre).
+* Pour l'exemple nous allons juste modifier le Diamètre de l'outil 3mm.
+* Ensuite entrer les vitesses de déplacement de l'outil et la vitesse de la broche.
+* Cliquer sur "**OK**".
 
 ![](https://github.com/Xav83130/Mini-CNC/blob/master/Tuto_Freecad/images/Tool_control.jpeg)
 ***
 A partir de maintenant nous allons créer les parcours d'outil.
-Pour faire simple, je vais utiliser l'outil par défaut "Default_Tool", je reviendrais sur le magasin d'outil en fin de tutoriel.
+Pour faire simple, je vais utiliser l'outil par défaut "**Default_Tool**", je reviendrais sur le magasin d'outil en fin de tutoriel.
 ***
 6. Cliquer sur l'icône "Parcours par rapport à un bords" en Bleu.
-     Aller sur l'onglet "Base Geometry" Sélectionner les arêtes du carré traversant (en vert sur l'image ci-dessous) et cliquer sur "**Add**" les arêtes sont ajoutées.
-     Aller ensuite dans l'onglet "Depths". "Final Depth" est à -10mm (correspond à l'épaisseur à usiner) et "Step down" correspond à la profondeur de passe 1mm dans notre cas.
-     Aller dans l'onglet "Operation". 
-          Tool Controller (notre outil) : Default_Tool
-          Cut Side : Inside (pour effectuer un détourage intérieur).
-          Direction : CW (direction de l'usinage).
-          Extra Offset : 0,00mm (ajoute un offset au diamètre de l'outil).
+     
+Aller sur l'onglet "**Base Geometry**".
+* Sélectionner les arêtes du carré traversant (en vert sur l'image ci-dessous).
+* Cliquer sur "**Add**". Les arêtes sont ajoutées.
+     
+Aller ensuite dans l'onglet "**Depths**". 
+* "**Final Depth**" est à -10mm (correspond à l'épaisseur à usiner)
+* "**Step down**" correspond à la profondeur de passe 1mm dans notre cas.
+     
+Aller dans l'onglet "**Operation**".
+* **Tool Controller** (notre outil) : Default_Tool.
+* **Cut Side** : Inside (pour effectuer un détourage intérieur).
+* **Direction** : CW (direction de l'usinage).
+* **Extra Offset** : 0,00mm (ajoute un offset au diamètre de l'outil).
+
      Cliquer sur "Apply" (Applique les changements). le parcours de détourage intérieur apparait.
      
 

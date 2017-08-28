@@ -7,31 +7,39 @@ Ce tutorial vous guideras pour débuter avec l'utilisation du module "Path".
 Pour reproduire ce tutoriel, je vous propose de télécharger la pièce avec laquelle j'ai fait le tutoriel. Piece initial à télécharger sans les parcours d'outil [ici](https://github.com/Xav83130/Mini-CNC/blob/master/Tuto_Freecad/Tuto_basic_Path_1.FCStd) 
 
 ![](https://github.com/Xav83130/Mini-CNC/blob/master/Tuto_Freecad/images/piece_etape_1.jpeg)
-
+***
 1. Une fois le fichier télécharger et ouvert, allez dans l'atelier "Path"
 ![](https://github.com/Xav83130/Mini-CNC/blob/master/Tuto_Freecad/images/1-atelier_path.jpeg)
-
+***
 2. Nous allons utiliser les outils entourés en couleurs
 ![](https://github.com/Xav83130/Mini-CNC/blob/master/Tuto_Freecad/images/barre_outils.jpg)
      * ****************Rouge**************** : Créer un object trajectoire de travail
      * ****************Orange**************** : Post-traitement de la tache sélectionnée.
      * ****************Vert**************** : Magasin d'outils.
      * ****************Bleu**************** : Parcours par rapport à un bords.
-     * ****************Jaune**************** : création d'une poche.
-
+     * ****************Jaune**************** : Création d'une poche.
+***
 3. Cliquer sur l'icône "Créer un object trajectoire de travail" en rouge.
      Un pop-up s'ouvre, cliquer sur "****************OK****************". 
      Dans la fenêtre de "vue combinée", "****************Job****************" est créé ainsi que "****************default_Tool****************".
 
 ![](https://github.com/Xav83130/Mini-CNC/blob/master/Tuto_Freecad/images/Vue_combinee_Job1.jpeg)
-
+***
 4. Double-cliquer sur "**Job**". CNC Job s'ouvre dans la vue combinée. 
      On vois 3 onglets : General, Stock et Post Processing.
      Aller sur l'Onglet "Post Processing" et sélectionner le post-processeur que vous désirez utiliser (dans mon cas, GRBL). Une fois sélectionner cliquer sur "OK".
 
 ![](https://github.com/Xav83130/Mini-CNC/blob/master/Tuto_Freecad/images/doubleclic_Job_post_processing.jpeg)
-
+***
 5. Double-cliquer sur "Default_Tool", Tool Control s'ouvre dans la vue combinée.
      cliquer sur "Edit Local Copy..." un pop-up s'ouvre, pour l'exemple nous allons juste modifier le Diamètre de l'outil 3mm. Ensuite entrer les vitesses de déplacement de l'outil et la vitesse de la broche.Cliquer sur "**OK**".
 
 ![](https://github.com/Xav83130/Mini-CNC/blob/master/Tuto_Freecad/images/Tool_control.jpeg)
+***
+A partir de maintenant nous allons créer les parcours d'outil.
+Pour faire simple, je vais utiliser l'outil par défaut "Default_Tool", je reviendrais sur le magasin d'outil en fin de tutoriel.
+***
+6. Cliquer sur l'icône "Création d'une poche" en Jaune.
+     Dans la vue combinée plusieurs onglets apparaissent: Base Geometry, Depths, Heights et Operation.
+     Aller dans "Base Geometry" 
+     

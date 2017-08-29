@@ -68,14 +68,25 @@ Aller dans l'onglet "**Operation**".
 * **Direction** : CW (direction de l'usinage).
 * **Extra Offset** : 0,00mm (ajoute un offset au diamètre de l'outil).
 
-     Cliquer sur "**Apply**" (Applique les changements). le parcours de détourage intérieur apparait.
+Cliquer sur "**Apply**" (Applique les changements). le parcours de détourage intérieur apparait.
      
+![](https://github.com/Xav83130/Mini-CNC/blob/master/Tuto_Freecad/images/carre_detourage_inter.jpeg)
 
+7. Cliquer sur l'icône "**Création d'une poche**" en Jaune.
+     Dans la vue combinée plusieurs onglets apparaissent: 
+* **Base Geometry**
+* **Depths**
+* **Heights**
+* **Operation**
+
+Aller dans "**Base Geometry**" 
+* Sélectionner le fond de la poche.
+* Cliquer sur "**Add**". La face est ajoutée.
+
+![](https://github.com/Xav83130/Mini-CNC/blob/master/Tuto_Freecad/images/onglet_operation.jpeg)
+
+Cliquer sur "**Apply**" (Applique le changement). le parcours de poche apparait.
 
 ***
 EN CONSTRUCTION
 ***
-Cliquer sur l'icône "Création d'une poche" en Jaune.
-     Dans la vue combinée plusieurs onglets apparaissent: Base Geometry, Depths, Heights et Operation.
-     Aller dans "Base Geometry" 
-     

@@ -90,3 +90,20 @@ Cliquer sur "**Apply**" (Applique le changement). le parcours de poche apparait.
 ***
 EN CONSTRUCTION
 ***
+8. Détourage extérieur
+* Sélectionner 2 arêtes (flèches Jaune)
+* Cliquer sur l'icône (flèche Rouge)
+* En cliquant sur cette icône, le reste des arêtes sont sélectionnées automatiquement. 
+
+![](https://github.com/Xav83130/Mini-CNC/blob/master/Tuto_Freecad/images/detourage_ext__selection.jpeg)
+
+9. Répéter maintenant **l'étape 6** (détourage intérieur)
+Aller dans l'onglet "**Operation**".
+* **Tool Controller** (notre outil) : Default_Tool.
+* **Cut Side** : Outside (pour effectuer un détourage extérieur).
+* **Direction** : CW (direction de l'usinage).
+* **Extra Offset** : 0,00mm (ajoute un offset au diamètre de l'outil).
+
+Cliquer sur "**Apply**" (Applique les changements). le parcours de détourage extérieur apparait.
+
+![](https://github.com/Xav83130/Mini-CNC/blob/master/Tuto_Freecad/images/detourage_ext__parcours.jpeg)

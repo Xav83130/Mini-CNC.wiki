@@ -87,9 +87,6 @@ Aller dans "**Base Geometry**"
 
 Cliquer sur "**Apply**" (Applique le changement). le parcours de poche apparait.
 
-***
-EN CONSTRUCTION
-***
 8. Détourage extérieur
 * Sélectionner 2 arêtes (flèches Jaune)
 * Cliquer sur l'icône (flèche Rouge)

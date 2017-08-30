@@ -109,6 +109,10 @@ Cliquer sur "**Apply**" (Applique les changements). le parcours de détourage ex
 ![](https://github.com/Xav83130/Mini-CNC/blob/master/Tuto_Freecad/images/detourage_ext__parcours.jpeg)
 
 10. Enregistrer le Gcode.
+
+* Sélectionner "**Job**" dans la vue combinée.
 * Cliquer sur l'icône Orange de la barre d'outil.
 * Sauvegarder le fichier au format accepté par votre logiciel de commande de votre machine. (.nc, .ngc, ...)
-* Le Gcode s'affiche dans un pop-up.
+* Le Gcode s'affiche dans un pop-up. Cliquer sur "**OK**".
+
+**!!Bravo!!**

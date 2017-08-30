@@ -115,6 +115,12 @@ Cliquer sur "**Apply**" (Applique les changements). le parcours de détourage ex
 * Sauvegarder le fichier au format accepté par votre logiciel de commande de votre machine. (.nc, .ngc, ...)
 * Le Gcode s'affiche dans un pop-up. Cliquer sur "**OK**".
 
+## Astuce:
+
+1. **changer l'ordre des parcours**
+* Pour changer l'ordre d'usinage, il suffit de double cliquer sur "**Job**".
+* Faire glisser l'operation que vous voulez déplacer et cliquer sur "**OK**".
+
 ## !!Bravo!! vous avez réussi à créer votre 1er Gcode avec Freecad.
 
 Je vous incites a faire des essais, changer des paramètres et si vous trouvez des bugs, les poster sur le Forum Officiel [Forum Path/CAM](https://forum.freecadweb.org/viewforum.php?style=4&f=15) 

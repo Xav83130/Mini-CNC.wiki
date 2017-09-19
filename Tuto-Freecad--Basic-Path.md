@@ -20,6 +20,7 @@ Pour reproduire ce tutoriel, je vous propose de télécharger la pièce avec laq
      * ****************Jaune**************** : Création d'une poche.
 ***
 3. Cliquer sur l'icône "Créer un object trajectoire de travail" en rouge.
+![](https://github.com/Xav83130/Mini-CNC/blob/master/Tuto_Freecad/images/barre_outils.jpg)
 * Un pop-up s'ouvre, cliquer sur "****************OK****************".
 * Dans la fenêtre de "vue combinée", "****************Job****************" est créé ainsi que "****************default_Tool****************".
 
@@ -52,6 +53,7 @@ A partir de maintenant nous allons créer les parcours d'outil.
 Pour faire simple, je vais utiliser l'outil par défaut "**Default_Tool**", je reviendrais sur le magasin d'outil en fin de tutoriel.
 ***
 6. Cliquer sur l'icône "Parcours par rapport à un bords" en Bleu.
+![](https://github.com/Xav83130/Mini-CNC/blob/master/Tuto_Freecad/images/barre_outils.jpg)
      
 Aller sur l'onglet "**Base Geometry**".
 * Sélectionner les arêtes du carré traversant (en vert sur l'image ci-dessous).
@@ -73,6 +75,7 @@ Cliquer sur "**Apply**" (Applique les changements). le parcours de détourage in
 ![](https://github.com/Xav83130/Mini-CNC/blob/master/Tuto_Freecad/images/carre_detourage_inter.jpeg)
 
 7. Cliquer sur l'icône "**Création d'une poche**" en Jaune.
+![](https://github.com/Xav83130/Mini-CNC/blob/master/Tuto_Freecad/images/barre_outils.jpg)
      Dans la vue combinée plusieurs onglets apparaissent: 
 * **Base Geometry**
 * **Depths**

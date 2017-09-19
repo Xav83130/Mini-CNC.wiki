@@ -12,7 +12,6 @@ Pour reproduire ce tutoriel, je vous propose de télécharger la pièce avec laq
 ![](https://github.com/Xav83130/Mini-CNC/blob/master/Tuto_Freecad/images/1-atelier_path.jpeg)
 ***
 2. Nous allons utiliser les outils entourés en couleurs
-![](https://github.com/Xav83130/Mini-CNC/blob/master/Tuto_Freecad/images/barre_outils.jpg)
      * ****************Rouge**************** : Créer un object trajectoire de travail
      * ****************Orange**************** : Post-traitement de la tache sélectionnée.
      * ****************Vert**************** : Magasin d'outils.
@@ -109,6 +108,7 @@ Cliquer sur "**Apply**" (Applique les changements). le parcours de détourage ex
 ![](https://github.com/Xav83130/Mini-CNC/blob/master/Tuto_Freecad/images/detourage_ext__parcours.jpeg)
 
 10. Enregistrer le Gcode.
+![](https://github.com/Xav83130/Mini-CNC/blob/master/Tuto_Freecad/images/barre_outils.jpg)
 
 * Sélectionner "**Job**" dans la vue combinée.
 * Cliquer sur l'icône Orange de la barre d'outil.

@@ -9,7 +9,7 @@ Pour reproduire ce tutoriel, je vous propose de télécharger la pièce avec laq
 ![](https://github.com/Xav83130/Mini-CNC/blob/master/Tuto_Freecad/images/piece_etape_1.jpeg)
 ***
 1. Une fois le fichier télécharger et ouvert, allez dans l'atelier "Path"
-![](https://github.com/Xav83130/Mini-CNC/blob/master/Tuto_Freecad/images/1-atelier_path.jpeg)
+![](https://github.com/Xav83130/Mini-CNC/blob/master/Tuto_Freecad/images/barre_outils.jpg)
 ***
 2. Nous allons utiliser les outils entourés en couleurs
      * ****************Rouge**************** : Créer un object trajectoire de travail
